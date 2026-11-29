@@ -1,7 +1,11 @@
 # Auto MPG Analysis — Lab 14 and Lab 15
 
 King Khalid University | 2323 CIS — Introduction to Data Science  
-Student: **Juman Mohammed (جومان محمد)**
+Student: **Juman Mohammed 448816760 
+Raghad Ahmed Aftan 448819235
+Rawan ABDULWAhab 448819226
+Bothainah mohammad 448816596
+Rasha Abdullah 448816799 )**
 
 ## Objective
 
